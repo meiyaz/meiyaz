@@ -1,28 +1,56 @@
-## Hi there 👋, this is Meiyazhagan here...
-![Profile views](https://gpvc.arturio.dev/Mr-Meiy)  <img src="https://img.shields.io/github/followers/Mr-Meiy?label=Follow" style=" float:left, margin-right:10px" /> [<img src="https://img.shields.io/badge/linkedin-follow-red" style=" float:left, margin-right:10px" />](https://www.linkedin.com/in/meiyazhagan-k-ab3b70151/)
+# 👋 Meiyazhagan Kulandaivel
+### Full Stack Engineer | Digital Banking Systems | Cloud Architecture
 
-- 🔭 I'm currently working with MERN Stack.
-- 💬 Ask me about Full stack web devlopment
-- 👯 I’m looking to collaborate with my friends
-- 🥅 2023 Goals: Laern more than as I learned in 2022
-- 📫 How to reach me: [linkedin](https://www.linkedin.com/in/meiyazhagan-k-ab3b70151/)
-- ⚡ Fun fact: I love to listening music, exploring new places.
+Engineer building secure, scalable, production-grade applications with strong backend foundations and modern frontend systems.
 
-## Connect with me:
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='32'>](https://github.com/Mr-Meiy)
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/gitlab.svg' alt='github' height='32'>](https://gitlab.com/Mr.Meiy)
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='32'>](https://www.linkedin.com/in/meiyazhagan-k-ab3b70151/)
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='32'>](https://www.instagram.com/mr_meiy/)
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg' alt='youtube' height='32'>](https://www.youtube.com/channel/UCKU_DJw8y5MIPXnj1akjWjg?view_as=subscriber)
+---
 
+## 💼 Professional Focus
 
-### About Me
+- Digital Banking & Financial Platforms  
+- Microservices & Secure REST APIs  
+- Cloud-native Deployments  
+- System Design & Performance Optimization  
 
-## image
+---
 
-I am a passionate learner, done B.E., specialized in Computer Science and Engineering and I am a full stack web developer. My hobbies are listening to music, audio books :headphones:,reading books :book:, playing tennis :tennis: etc..
+## 🛠 Technical Stack
 
-![Meiyazhagan Github Status](https://github-readme-stats.vercel.app/api?username=Mr-Meiy&count_private=true)
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Meiy)](https://github.com/Mr-Meiy/Mr-Meiy)
+### Backend
+Java • Spring Boot • Node.js • Express • .NET  
 
+### Frontend
+React • Next.js • Angular • TypeScript  
 
+### Data & Messaging
+MongoDB • PostgreSQL • MySQL • SQL Server • Redis • Kafka  
+
+### Cloud & DevOps
+AWS • Azure • Docker • Jenkins • Nginx • Linux  
+
+---
+
+## 🚀 Currently Scaling In
+
+- Advanced System Design  
+- Distributed Architectures  
+- Cloud Infrastructure Patterns  
+- AI Integration in Web Applications  
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=meiyaz&show_icons=true&theme=github_dark) &emsp;&emsp;&emsp;&emsp;  ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=meiyaz&layout=compact&theme=radical)
+
+---
+
+## 🌐 Connect With Me
+
+🌍 Portfolio: https://meiy.vercel.app  
+📧 Email: kmeiyazhagan14@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/meiyazhagan  
+
+---
+
+> I build financial-grade systems that solve real business problems - not demo projects.
