@@ -41,7 +41,7 @@ AWS • Azure • Docker • Jenkins • Nginx • Linux
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=meiyaz&show_icons=true&theme=github_dark) &emsp;&emsp;&emsp;&emsp;  ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=meiyaz&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=meiyaz&show_icons=true&theme=github_dark) &emsp;&emsp;&emsp;&emsp;  ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=meiyaz&layout=compact&theme=radical&langs_count=8&hide=html,css,jupyter%20notebook)
 
 ---
 
